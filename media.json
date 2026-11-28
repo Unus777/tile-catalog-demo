@@ -997,189 +997,30 @@
     },
     "VHF612501": {
       "order": [
-        "u:dealer-20261118-01",
-        "u:dealer-20261118-02",
-        "u:dealer-20261118-03",
-        "u:dealer-20261118-04",
-        "u:dealer-20261118-05",
-        "u:dealer-20261118-06",
-        "u:dealer-20261118-07",
-        "u:dealer-20261118-08",
-        "u:dealer-20261118-09"
+        "g:01.766d01150720",
+        "g:02.1e823b2e610b",
+        "g:03.9423b62ab906",
+        "g:04.17a16e2363f0",
+        "g:05.a7ddaaea1715",
+        "g:06.4ce2c1791249",
+        "g:07.564d2dcff46e",
+        "g:08.a7c86e36b2fa",
+        "g:09.3169e2fa9b27"
       ],
       "hidden": [
+        "card",
+        "tile",
+        "g:01.67d97378",
+        "g:02.8999d61b",
+        "g:03.7be131b9",
+        "g:04.d1a934b0",
         "g:05.a07819f4",
         "g:06.9ed795e5",
         "g:07.0caf78a4",
-        "g:04.d1a934b0",
         "g:08.2fce76a9",
-        "g:01.67d97378",
         "g:09.0d5f4f2b"
       ],
-      "files": {
-        "u:fd5aaos2f1": {
-          "src": "overrides/media/VHF612501/fd5aaos2f1.jpg",
-          "thumb": "overrides/media/VHF612501/fd5aaos2f1_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "0d099eb6-8b7b-474e-ba81-c3638e58701f.png"
-        },
-        "u:fd5abi1kg5": {
-          "src": "overrides/media/VHF612501/fd5abi1kg5.jpg",
-          "thumb": "overrides/media/VHF612501/fd5abi1kg5_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "2b2ee016-88c0-46f2-8c4f-32d3dcf92026.png"
-        },
-        "u:fd5acfth07": {
-          "src": "overrides/media/VHF612501/fd5acfth07.jpg",
-          "thumb": "overrides/media/VHF612501/fd5acfth07_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "6a0ebcc7-9aad-43a0-95c8-a569ee05af43.png"
-        },
-        "u:fd5ad3u2gb": {
-          "src": "overrides/media/VHF612501/fd5ad3u2gb.jpg",
-          "thumb": "overrides/media/VHF612501/fd5ad3u2gb_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "7fe02b39-3299-4423-bbe4-809c82631cec.png"
-        },
-        "u:fd5adqsyg7": {
-          "src": "overrides/media/VHF612501/fd5adqsyg7.jpg",
-          "thumb": "overrides/media/VHF612501/fd5adqsyg7_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "12f5ec4b-a95e-410f-ba4d-ca83e1b05fcc.png"
-        },
-        "u:fd5aegflq3": {
-          "src": "overrides/media/VHF612501/fd5aegflq3.jpg",
-          "thumb": "overrides/media/VHF612501/fd5aegflq3_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "3146412b-4f3c-4a98-b73b-39f601c2194d.png"
-        },
-        "u:fd5af3p8hs": {
-          "src": "overrides/media/VHF612501/fd5af3p8hs.jpg",
-          "thumb": "overrides/media/VHF612501/fd5af3p8hs_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "c19e213d-3f65-4b8f-933b-4fb69d8146f3.png"
-        },
-        "u:fd5afnmere": {
-          "src": "overrides/media/VHF612501/fd5afnmere.jpg",
-          "thumb": "overrides/media/VHF612501/fd5afnmere_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "c1667b44-e144-4402-84f3-399f252a21c6.png"
-        },
-        "u:fd5agac2cq": {
-          "src": "overrides/media/VHF612501/fd5agac2cq.jpg",
-          "thumb": "overrides/media/VHF612501/fd5agac2cq_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "e9c1a32e-654c-4ef8-9021-ea33cfd0f3f9.png"
-        },
-        "u:dealer-20261118-01": {
-          "src": "overrides/media/VHF612501/dealer-20261118-01.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-01.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 01.jpg"
-        },
-        "u:dealer-20261118-02": {
-          "src": "overrides/media/VHF612501/dealer-20261118-02.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-02.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 02.jpg"
-        },
-        "u:dealer-20261118-03": {
-          "src": "overrides/media/VHF612501/dealer-20261118-03.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-03.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 03.jpg"
-        },
-        "u:dealer-20261118-04": {
-          "src": "overrides/media/VHF612501/dealer-20261118-04.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-04.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 04.jpg"
-        },
-        "u:dealer-20261118-05": {
-          "src": "overrides/media/VHF612501/dealer-20261118-05.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-05.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 05.jpg"
-        },
-        "u:dealer-20261118-06": {
-          "src": "overrides/media/VHF612501/dealer-20261118-06.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-06.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 06.jpg"
-        },
-        "u:dealer-20261118-07": {
-          "src": "overrides/media/VHF612501/dealer-20261118-07.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-07.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 07.jpg"
-        },
-        "u:dealer-20261118-08": {
-          "src": "overrides/media/VHF612501/dealer-20261118-08.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-08.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 08.jpg"
-        },
-        "u:dealer-20261118-09": {
-          "src": "overrides/media/VHF612501/dealer-20261118-09.jpg",
-          "thumb": "overrides/media/VHF612501/dealer-20261118-09.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Лайт 09.jpg"
-        }
-      },
+      "files": {},
       "room": null,
       "floor": null,
       "scene": ""
