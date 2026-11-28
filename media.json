@@ -1,10 +1,9 @@
 {
   "version": 1,
-  "updated": "2026-11-28T20:23:39.213Z",
+  "updated": "2026-11-22T15:52:07.687Z",
   "items": {
     "VHP612038": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -240,15 +239,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Айссноу 11.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612038/tile.jpg",
-          "thumb": "covers/VHP612038.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 511,
-          "h": 979,
-          "name": "Поверхность плитки"
         }
       },
       "room": {
@@ -260,7 +250,6 @@
     },
     "VHF612802": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -443,15 +432,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Асфальт Грей 09.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612802/tile.jpg",
-          "thumb": "covers/VHF612802.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 699,
-          "h": 1331,
-          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -460,7 +440,6 @@
     },
     "VHF612803": {
       "order": [
-        "u:texture-cover",
         "g:01.ef0219e415a3",
         "g:02.f532c2ce3786",
         "g:03.de7b827dff5b",
@@ -482,24 +461,13 @@
         "g:07.9f18722b",
         "g:08.13afd2af"
       ],
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF612803/tile.jpg",
-          "thumb": "covers/VHF612803.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 387,
-          "h": 782,
-          "name": "Поверхность плитки"
-        }
-      },
+      "files": {},
       "room": null,
       "floor": null,
       "scene": ""
     },
     "VHF612801": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -681,15 +649,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Асфальт Грей Лайт 09.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612801/tile.jpg",
-          "thumb": "covers/VHF612801.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 510,
-          "h": 882,
-          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -698,7 +657,6 @@
     },
     "VHF612503": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -860,15 +818,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Бетон Грей 08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612503/tile.jpg",
-          "thumb": "covers/VHF612503.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 171,
-          "h": 343,
-          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -877,7 +826,6 @@
     },
     "VHFZ612810": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -1041,15 +989,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Бетон Крем 08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHFZ612810/tile.jpg",
-          "thumb": "covers/VHFZ612810.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 469,
-          "h": 961,
-          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -1058,7 +997,6 @@
     },
     "VHF612501": {
       "order": [
-        "u:texture-cover",
         "g:01.766d01150720",
         "g:02.1e823b2e610b",
         "g:03.9423b62ab906",
@@ -1082,24 +1020,13 @@
         "g:08.2fce76a9",
         "g:09.0d5f4f2b"
       ],
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF612501/tile.jpg",
-          "thumb": "covers/VHF612501.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 635,
-          "h": 1245,
-          "name": "Поверхность плитки"
-        }
-      },
+      "files": {},
       "room": null,
       "floor": null,
       "scene": ""
     },
     "VHP600853": {
       "order": [
-        "u:texture-cover",
         "u:fgzi43tbsy",
         "u:fgzi573gqj",
         "u:fgzi4ofgtu",
@@ -1176,15 +1103,6 @@
           "kind": "product",
           "role": "room",
           "name": "texture"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP600853/tile.jpg",
-          "thumb": "covers/VHP600853.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 662,
-          "h": 662,
-          "name": "Поверхность плитки"
         }
       },
       "room": {
@@ -1196,7 +1114,6 @@
     },
     "VHF612114": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -1379,15 +1296,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Галина Грей Мат 09.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612114/tile.jpg",
-          "thumb": "covers/VHF612114.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 708,
-          "h": 1341,
-          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -1396,7 +1304,6 @@
     },
     "VHP612441": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -1488,15 +1395,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612441/tile.jpg",
-          "thumb": "covers/VHP612441.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 638,
-          "h": 1289,
-          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -1505,7 +1403,6 @@
     },
     "VHF612816": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -1706,15 +1603,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Каро Вайт 10.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612816/tile.jpg",
-          "thumb": "covers/VHF612816.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 637,
-          "h": 1270,
-          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -1723,7 +1611,6 @@
     },
     "VHP612390": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -1802,15 +1689,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Лейла 07.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612390/tile.jpg",
-          "thumb": "covers/VHP612390.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 471,
-          "h": 911,
-          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -1819,7 +1697,6 @@
     },
     "VHF612135": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -1902,21 +1779,11 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Вуд Калифорния 08.png"
-        },
-        "u:texture-cover": {
-          "src": "covers/VHF612135-surface.webp",
-          "thumb": "covers/VHF612135.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 717,
-          "h": 1388,
-          "name": "Поверхность плитки"
         }
       }
     },
     "VHF612857": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -1999,21 +1866,11 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Вуд Монтано 08.png"
-        },
-        "u:texture-cover": {
-          "src": "covers/VHF612857-surface.webp",
-          "thumb": "covers/VHF612857.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 710,
-          "h": 1403,
-          "name": "Поверхность плитки"
         }
       }
     },
     "VHF612158": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -2056,21 +1913,11 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Вуд Невада 04.jpg"
-        },
-        "u:texture-cover": {
-          "src": "covers/VHF612158-surface.webp",
-          "thumb": "covers/VHF612158.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 666,
-          "h": 1320,
-          "name": "Поверхность плитки"
         }
       }
     },
     "VHF612133": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -2243,21 +2090,11 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Вуд Чикаго Браун 17.jpg"
-        },
-        "u:texture-cover": {
-          "src": "covers/VHF612133-surface.webp",
-          "thumb": "covers/VHF612133.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 674,
-          "h": 1376,
-          "name": "Поверхность плитки"
         }
       }
     },
     "VHF612822": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -2359,21 +2196,11 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Лиам Крем Мат 09.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612822/tile.jpg",
-          "thumb": "covers/VHF612822.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 608,
-          "h": 1287,
-          "name": "Поверхность плитки"
         }
       }
     },
     "VHP612826": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -2458,21 +2285,11 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Минерал Грей 08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612826/tile.jpg",
-          "thumb": "covers/VHP612826.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 188,
-          "h": 383,
-          "name": "Поверхность плитки"
         }
       }
     },
     "VHP612800": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -2560,21 +2377,11 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Миррор Вайт 08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612800/tile.jpg",
-          "thumb": "covers/VHP612800.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 414,
-          "h": 904,
-          "name": "Поверхность плитки"
         }
       }
     },
     "VHP612039": {
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -2632,15 +2439,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Оливия Грей 05.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612039/tile.jpg",
-          "thumb": "covers/VHP612039.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 422,
-          "h": 860,
-          "name": "Поверхность плитки"
         }
       }
     },
@@ -2717,15 +2515,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612887/tile.jpg",
-          "thumb": "covers/VHP612887.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 505,
-          "h": 967,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -2738,7 +2527,6 @@
         "g:07.d28bf4f0"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -2822,15 +2610,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612122/tile.jpg",
-          "thumb": "covers/VHF612122.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 171,
-          "h": 346,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -2844,7 +2623,6 @@
         "g:08.abe3989e"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -3018,15 +2796,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "e5712fa8-702c-4a36-95df-c344b6a9a6bf.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHM612805/tile.jpg",
-          "thumb": "covers/VHM612805.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 683,
-          "h": 1333,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -3048,7 +2817,6 @@
         "u:dealer-20261118-08"
       ],
       "order": [
-        "u:texture-cover",
         "u:s0lktud7rr",
         "u:s0lkpx4kni",
         "u:s0lkt0pv4r",
@@ -3062,17 +2830,7 @@
       ]
     },
     "VHJ600001": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHJ600001/tile.jpg",
-          "thumb": "covers/VHJ600001.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 1357,
-          "h": 1400,
-          "name": "Поверхность плитки"
-        }
-      },
+      "files": {},
       "hidden": [
         "card",
         "tile",
@@ -3089,7 +2847,6 @@
         "g:11.0562e1c3"
       ],
       "order": [
-        "u:texture-cover",
         "g:01.e30b1c35fd8a",
         "g:02.739a358ba5be",
         "g:03.f3f1d4ea2696",
@@ -3203,15 +2960,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "11.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHJ600010/tile.jpg",
-          "thumb": "covers/VHJ600010.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 1089,
-          "h": 1074,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -3228,7 +2976,6 @@
         "g:11.1994d6ab"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -3333,15 +3080,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "10.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP600502/tile.jpg",
-          "thumb": "covers/VHP600502.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 1115,
-          "h": 1082,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -3355,7 +3093,6 @@
         "g:10.92582a0b"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -3468,15 +3205,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "11.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP600801/tile.jpg",
-          "thumb": "covers/VHP600801.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 885,
-          "h": 885,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -3492,7 +3220,6 @@
         "g:11.28b969a3"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -3507,17 +3234,7 @@
       ]
     },
     "VHP600157": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600157/tile.jpg",
-          "thumb": "covers/VHP600157.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 1114,
-          "h": 1098,
-          "name": "Поверхность плитки"
-        }
-      },
+      "files": {},
       "hidden": [
         "card",
         "tile",
@@ -3536,7 +3253,6 @@
         "g:13.c54c6b56"
       ],
       "order": [
-        "u:texture-cover",
         "g:01.5426b039a7a1",
         "g:02.8f4df992b319",
         "g:03.b7477bd82760",
@@ -3553,17 +3269,7 @@
       ]
     },
     "VHP600003": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600003/tile.jpg",
-          "thumb": "covers/VHP600003.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 1400,
-          "h": 1318,
-          "name": "Поверхность плитки"
-        }
-      },
+      "files": {},
       "hidden": [
         "card",
         "tile",
@@ -3579,7 +3285,6 @@
         "g:10.728f6458"
       ],
       "order": [
-        "u:texture-cover",
         "g:01.b3ecc21aeb5d",
         "g:02.acbedbbe20ae",
         "g:03.bd5c2c0a97b3",
@@ -3674,15 +3379,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "09.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF600268/tile.jpg",
-          "thumb": "covers/VHF600268.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 984,
-          "h": 988,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -3694,7 +3390,6 @@
         "g:09.003dd578"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -3779,15 +3474,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP600288/tile.jpg",
-          "thumb": "covers/VHP600288.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 637,
-          "h": 637,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -3799,7 +3485,6 @@
         "g:04.f9be4c16"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -3883,15 +3568,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP600813/tile.jpg",
-          "thumb": "covers/VHP600813.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 892,
-          "h": 878,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -3905,7 +3581,6 @@
         "g:02.e58e2c19"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -3998,15 +3673,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "09.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP600822/tile.jpg",
-          "thumb": "covers/VHP600822.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 951,
-          "h": 960,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -4018,7 +3684,6 @@
         "g:09.e5ec462b"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -4103,15 +3768,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF600822/tile.jpg",
-          "thumb": "covers/VHF600822.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 662,
-          "h": 662,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -4124,7 +3780,6 @@
         "g:06.36bb88fc"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -4208,15 +3863,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF600188/tile.jpg",
-          "thumb": "covers/VHF600188.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 666,
-          "h": 666,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -4228,7 +3874,6 @@
         "g:03.d1e8f1a9"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -4357,15 +4002,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "13.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP600132/tile.jpg",
-          "thumb": "covers/VHP600132.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 1120,
-          "h": 1107,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -4392,7 +4028,6 @@
         "g:24.179d51b0"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -4505,19 +4140,9 @@
           "kind": "interior",
           "role": "gallery",
           "name": "10.jpg"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612392/tile.jpg",
-          "thumb": "covers/VHP612392.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 405,
-          "h": 809,
-          "name": "Поверхность плитки"
         }
       },
       "order": [
-        "u:texture-cover",
         "u:dealer-20261119-01",
         "u:dealer-20261119-02",
         "u:dealer-20261119-03",
@@ -4603,15 +4228,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612808/tile.jpg",
-          "thumb": "covers/VHP612808.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 192,
-          "h": 336,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -4624,7 +4240,6 @@
         "g:03.bf5e4db1"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261119-01",
         "u:dealer-20261119-02",
         "u:dealer-20261119-03",
@@ -4708,15 +4323,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612037/tile.jpg",
-          "thumb": "covers/VHP612037.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 558,
-          "h": 1143,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -4730,7 +4336,6 @@
         "g:02.f1a5a7ea"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261119-01",
         "u:dealer-20261119-02",
         "u:dealer-20261119-03",
@@ -4814,15 +4419,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612105/tile.jpg",
-          "thumb": "covers/VHF612105.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 499,
-          "h": 1023,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -4834,7 +4430,6 @@
         "g:01.ab5f6c39"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261119-01",
         "u:dealer-20261119-02",
         "u:dealer-20261119-03",
@@ -4918,15 +4513,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHR612004/tile.jpg",
-          "thumb": "covers/VHR612004.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 492,
-          "h": 998,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -4939,7 +4525,6 @@
         "g:02.d6262517"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261119-01",
         "u:dealer-20261119-02",
         "u:dealer-20261119-03",
@@ -4996,15 +4581,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "05.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHP612042/tile.jpg",
-          "thumb": "covers/VHP612042.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 433,
-          "h": 1004,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -5014,7 +4590,6 @@
         "g:04.31a3d290"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261121-01",
         "u:dealer-20261121-02",
         "u:dealer-20261121-03",
@@ -5095,15 +4670,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHJ600005/tile.jpg",
-          "thumb": "covers/VHJ600005.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 666,
-          "h": 666,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -5116,7 +4682,6 @@
         "g:01.a0999c36"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261124-01",
         "u:dealer-20261124-02",
         "u:dealer-20261124-03",
@@ -5200,15 +4765,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHJ600006/tile.jpg",
-          "thumb": "covers/VHJ600006.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 662,
-          "h": 662,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -5220,7 +4776,6 @@
         "g:08.fb19d222"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261122-01",
         "u:dealer-20261122-02",
         "u:dealer-20261122-03",
@@ -5232,17 +4787,7 @@
       ]
     },
     "VHJ600014": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHJ600014/tile.jpg",
-          "thumb": "covers/VHJ600014.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 388,
-          "h": 388,
-          "name": "Поверхность плитки"
-        }
-      },
+      "files": {},
       "hidden": [
         "card",
         "tile",
@@ -5264,7 +4809,6 @@
         "g:08.93d35a48c670"
       ],
       "order": [
-        "u:texture-cover",
         "g:01.280f0e5eeb5c",
         "g:02.1aa2357a3e2b",
         "g:03.684547db458d",
@@ -5276,17 +4820,7 @@
       ]
     },
     "VHJ600015": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHJ600015/tile.jpg",
-          "thumb": "covers/VHJ600015.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 340,
-          "h": 340,
-          "name": "Поверхность плитки"
-        }
-      },
+      "files": {},
       "hidden": [
         "card",
         "tile",
@@ -5300,7 +4834,6 @@
         "g:08.de3a7901"
       ],
       "order": [
-        "u:texture-cover",
         "g:01.0024267c8299",
         "g:02.ec772ae6cb28",
         "g:03.3072fcba31ec",
@@ -5384,15 +4917,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHR612002/tile.jpg",
-          "thumb": "covers/VHR612002.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 445,
-          "h": 984,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -5404,7 +4928,6 @@
         "g:01.9db33474"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261121-01",
         "u:dealer-20261121-02",
         "u:dealer-20261121-03",
@@ -5488,15 +5011,6 @@
           "kind": "interior",
           "role": "gallery",
           "name": "08.png"
-        },
-        "u:texture-cover": {
-          "src": "img2/VHF612823/tile.jpg",
-          "thumb": "covers/VHF612823.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 433,
-          "h": 889,
-          "name": "Поверхность плитки"
         }
       },
       "hidden": [
@@ -5508,7 +5022,6 @@
         "g:01.48e470da"
       ],
       "order": [
-        "u:texture-cover",
         "u:dealer-20261121-01",
         "u:dealer-20261121-02",
         "u:dealer-20261121-03",
@@ -5521,7 +5034,6 @@
     },
     "VHF600096": {
       "order": [
-        "u:texture-cover",
         "g:01.7d8ee7c3aef8",
         "g:02.56eae4a7b542",
         "g:03.841d876db594",
@@ -5543,21 +5055,10 @@
         "g:07.37bad2b2",
         "g:08.5c429245"
       ],
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600096/tile.jpg",
-          "thumb": "covers/VHF600096.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 571,
-          "h": 571,
-          "name": "Поверхность плитки"
-        }
-      }
+      "files": {}
     },
     "VHF600801": {
       "order": [
-        "u:texture-cover",
         "g:01.d09e051e3358",
         "g:02.3a90a56c20f3",
         "g:03.1b985fccfe8d",
@@ -5579,21 +5080,10 @@
         "g:07.a45519d8",
         "g:08.2b8329a8"
       ],
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600801/tile.jpg",
-          "thumb": "covers/VHF600801.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 600,
-          "h": 600,
-          "name": "Поверхность плитки"
-        }
-      }
+      "files": {}
     },
     "VHF600503": {
       "order": [
-        "u:texture-cover",
         "g:01.bff270c256b5",
         "g:02.cadcb93e832f",
         "g:03.d8019e644833",
@@ -5615,21 +5105,10 @@
         "g:07.41fe68e5",
         "g:08.56f9a231"
       ],
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600503/tile.jpg",
-          "thumb": "covers/VHF600503.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 600,
-          "h": 600,
-          "name": "Поверхность плитки"
-        }
-      }
+      "files": {}
     },
     "VHF600501": {
       "order": [
-        "u:texture-cover",
         "g:01.c0604d384b1b",
         "g:02.0bd36be053f6",
         "g:03.776cf4e37f19",
@@ -5651,438 +5130,7 @@
         "g:07.ff322132",
         "g:08.cffacb54"
       ],
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600501/tile.jpg",
-          "thumb": "covers/VHF600501.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 600,
-          "h": 600,
-          "name": "Поверхность плитки"
-        }
-      }
-    },
-    "VHP600806": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600806/tile.jpg",
-          "thumb": "covers/VHP600806.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 698,
-          "h": 698,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:07.d79884de"
-      ]
-    },
-    "VHP600865": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600865/tile.jpg",
-          "thumb": "covers/VHP600865.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 403,
-          "h": 403,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:05.a1cebb2a"
-      ]
-    },
-    "VHF600849": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600849/tile.jpg",
-          "thumb": "covers/VHF600849.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 637,
-          "h": 637,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:07.122fe021"
-      ]
-    },
-    "VHF600850": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600850/tile.jpg",
-          "thumb": "covers/VHF600850.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 600,
-          "h": 600,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:05.fb480967"
-      ]
-    },
-    "VHFZ600837": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHFZ600837/tile.jpg",
-          "thumb": "covers/VHFZ600837.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 571,
-          "h": 571,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:08.f44bbffe"
-      ]
-    },
-    "VHP600274": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600274/tile.jpg",
-          "thumb": "covers/VHP600274.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 637,
-          "h": 637,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:07.b7d5dc44"
-      ]
-    },
-    "VHF600228": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600228/tile.jpg",
-          "thumb": "covers/VHF600228.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 571,
-          "h": 571,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:04.4262f17e"
-      ]
-    },
-    "VHF600224": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600224/tile.jpg",
-          "thumb": "covers/VHF600224.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 600,
-          "h": 600,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:06.fd21053f"
-      ]
-    },
-    "VHF600818": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600818/tile.jpg",
-          "thumb": "covers/VHF600818.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 597,
-          "h": 597,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:05.9b67ef6b"
-      ]
-    },
-    "VHF600851": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600851/tile.jpg",
-          "thumb": "covers/VHF600851.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 782,
-          "h": 782,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:05.17294988"
-      ]
-    },
-    "VHP600810": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600810/tile.jpg",
-          "thumb": "covers/VHP600810.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 702,
-          "h": 702,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:05.6f7a01a2"
-      ]
-    },
-    "VHP600289": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600289/tile.jpg",
-          "thumb": "covers/VHP600289.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 506,
-          "h": 506,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:05.2f04c710"
-      ]
-    },
-    "VHP600826": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600826/tile.jpg",
-          "thumb": "covers/VHP600826.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 668,
-          "h": 668,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:07.75c75446"
-      ]
-    },
-    "VHP600000": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHP600000/tile.jpg",
-          "thumb": "covers/VHP600000.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 410,
-          "h": 410,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:05.6c4cb0d3"
-      ]
-    },
-    "VHF600252": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600252/tile.jpg",
-          "thumb": "covers/VHF600252.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 702,
-          "h": 702,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:09.71146f5b"
-      ]
-    },
-    "VHF600085C": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600085C/tile.jpg",
-          "thumb": "covers/VHF600085C.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 600,
-          "h": 600,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:07.3ad310ba"
-      ]
-    },
-    "VHF600007": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600007/tile.jpg",
-          "thumb": "covers/VHF600007.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 767,
-          "h": 767,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:08.178d61d5"
-      ]
-    },
-    "VHF600080": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600080/tile.jpg",
-          "thumb": "covers/VHF600080.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 340,
-          "h": 340,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:08.5769a7f4"
-      ]
-    },
-    "VHF600249": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600249/tile.jpg",
-          "thumb": "covers/VHF600249.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 702,
-          "h": 702,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:06.ff18f90c"
-      ]
-    },
-    "VHF600229": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600229/tile.jpg",
-          "thumb": "covers/VHF600229.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 860,
-          "h": 860,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:07.d6859e21"
-      ]
-    },
-    "VHF600227": {
-      "files": {
-        "u:texture-cover": {
-          "src": "img2/VHF600227/tile.jpg",
-          "thumb": "covers/VHF600227.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 698,
-          "h": 698,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover",
-        "g:07.8eb7e0bb"
-      ]
-    },
-    "VHP612438": {
-      "files": {
-        "u:texture-cover": {
-          "src": "covers/VHP612438-surface.webp",
-          "thumb": "covers/VHP612438.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 700,
-          "h": 1427,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover"
-      ]
-    },
-    "VHP612439": {
-      "files": {
-        "u:texture-cover": {
-          "src": "covers/VHP612439-surface.webp",
-          "thumb": "covers/VHP612439.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 722,
-          "h": 1379,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover"
-      ]
-    },
-    "VHP612440": {
-      "files": {
-        "u:texture-cover": {
-          "src": "covers/VHP612440-surface.webp",
-          "thumb": "covers/VHP612440.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 796,
-          "h": 1600,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover"
-      ]
-    },
-    "VHF612800": {
-      "files": {
-        "u:texture-cover": {
-          "src": "covers/VHF612800-surface.webp",
-          "thumb": "covers/VHF612800.webp",
-          "kind": "product",
-          "role": "gallery",
-          "w": 663,
-          "h": 1312,
-          "name": "Поверхность плитки"
-        }
-      },
-      "order": [
-        "u:texture-cover"
-      ]
+      "files": {}
     }
   }
 }
