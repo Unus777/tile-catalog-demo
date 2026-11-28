@@ -5134,6 +5134,20 @@
     },
     "VHP612438": {
       "order": [
+        "g:01.30d1edec07cc",
+        "g:02.c55ccaf94665",
+        "g:03.b60874e71e7c",
+        "g:04.ecf024ac694a",
+        "g:05.d787c2519098",
+        "g:06.dbe5d95eecfd",
+        "g:07.4d58ad41928b",
+        "g:08.84b7c7d1c943",
+        "g:09.72bef719a7ad",
+        "g:10.9ca8a57fab1b"
+      ],
+      "hidden": [
+        "card",
+        "tile",
         "g:01.dd9f1a970665",
         "g:02.afb2c284d9be",
         "g:03.9485163d5c73",
@@ -5144,10 +5158,6 @@
         "g:08.84b7c7d1c943",
         "g:09.72bef719a7ad",
         "g:10.9ca8a57fab1b"
-      ],
-      "hidden": [
-        "card",
-        "tile"
       ],
       "files": {}
     }
