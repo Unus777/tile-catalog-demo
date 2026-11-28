@@ -4,6 +4,7 @@
   "items": {
     "VHP612038": {
       "order": [
+        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -239,6 +240,15 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Айссноу 11.png"
+        },
+        "u:texture-cover": {
+          "src": "img2/VHP612038/tile.jpg",
+          "thumb": "covers/VHP612038.webp",
+          "kind": "product",
+          "role": "gallery",
+          "w": 511,
+          "h": 979,
+          "name": "Поверхность плитки"
         }
       },
       "room": {
@@ -250,6 +260,7 @@
     },
     "VHF612802": {
       "order": [
+        "u:texture-cover",
         "u:dealer-20261118-01",
         "u:dealer-20261118-02",
         "u:dealer-20261118-03",
@@ -432,6 +443,15 @@
           "kind": "interior",
           "role": "gallery",
           "name": "Асфальт Грей 09.png"
+        },
+        "u:texture-cover": {
+          "src": "img2/VHF612802/tile.jpg",
+          "thumb": "covers/VHF612802.webp",
+          "kind": "product",
+          "role": "gallery",
+          "w": 699,
+          "h": 1331,
+          "name": "Поверхность плитки"
         }
       },
       "room": null,
@@ -440,6 +460,7 @@
     },
     "VHF612803": {
       "order": [
+        "u:texture-cover",
         "g:01.ef0219e415a3",
         "g:02.f532c2ce3786",
         "g:03.de7b827dff5b",
@@ -461,7 +482,17 @@
         "g:07.9f18722b",
         "g:08.13afd2af"
       ],
-      "files": {},
+      "files": {
+        "u:texture-cover": {
+          "src": "img2/VHF612803/tile.jpg",
+          "thumb": "covers/VHF612803.webp",
+          "kind": "product",
+          "role": "gallery",
+          "w": 387,
+          "h": 782,
+          "name": "Поверхность плитки"
+        }
+      },
       "room": null,
       "floor": null,
       "scene": ""
