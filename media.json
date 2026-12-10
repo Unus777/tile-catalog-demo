@@ -151,169 +151,28 @@
     },
     "VHF612503": {
       "order": [
-        "u:dealer-20261118-01",
-        "u:dealer-20261118-02",
-        "u:dealer-20261118-03",
-        "u:dealer-20261118-04",
-        "u:dealer-20261118-05",
-        "u:dealer-20261118-06",
-        "u:dealer-20261118-07",
-        "u:dealer-20261118-08"
+        "g:01.3951cef1e275",
+        "g:02.efff1136dc9c",
+        "g:03.cc83c16a368b",
+        "g:04.604b0ecd4ff4",
+        "g:05.269969ddcc90",
+        "g:06.22f8edbf1486",
+        "g:07.87af985b1102",
+        "g:08.35142bbb70bd"
       ],
       "hidden": [
-        "g:07.d80d3bcd",
+        "card",
+        "tile",
+        "g:01.6ccd3255",
+        "g:02.356f5d7b",
+        "g:03.7ebb7fa7",
+        "g:04.ea00584c",
         "g:05.3c5fe62e",
         "g:06.92bd45bf",
-        "g:08.5d651b87",
-        "g:04.ea00584c",
-        "g:01.6ccd3255"
+        "g:07.d80d3bcd",
+        "g:08.5d651b87"
       ],
-      "files": {
-        "u:fczj12om1q": {
-          "src": "overrides/media/VHF612503/fczj12om1q.jpg",
-          "thumb": "overrides/media/VHF612503/fczj12om1q_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "35a64269-bf59-4594-ba0e-db7c95437532.png"
-        },
-        "u:fczj1vbmng": {
-          "src": "overrides/media/VHF612503/fczj1vbmng.jpg",
-          "thumb": "overrides/media/VHF612503/fczj1vbmng_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "65625be6-ee84-40aa-bb8f-cf7f1a718a80.png"
-        },
-        "u:fczj2qjbe5": {
-          "src": "overrides/media/VHF612503/fczj2qjbe5.jpg",
-          "thumb": "overrides/media/VHF612503/fczj2qjbe5_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "b18eec1b-274d-4f6d-bbe1-05bbc43dca5e.png"
-        },
-        "u:fczj3ftxyz": {
-          "src": "overrides/media/VHF612503/fczj3ftxyz.jpg",
-          "thumb": "overrides/media/VHF612503/fczj3ftxyz_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "c9c789d5-3bea-484f-9a8c-2a3f85e6ee9d.png"
-        },
-        "u:fczj45cfog": {
-          "src": "overrides/media/VHF612503/fczj45cfog.jpg",
-          "thumb": "overrides/media/VHF612503/fczj45cfog_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "d03cdaaa-b03b-40d3-9662-062951965789.png"
-        },
-        "u:fczj4w0ois": {
-          "src": "overrides/media/VHF612503/fczj4w0ois.jpg",
-          "thumb": "overrides/media/VHF612503/fczj4w0ois_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "d201f575-6995-4d03-932b-276517ed4dcf.png"
-        },
-        "u:fczj5law63": {
-          "src": "overrides/media/VHF612503/fczj5law63.jpg",
-          "thumb": "overrides/media/VHF612503/fczj5law63_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "e28fe52a-e408-419f-8e83-9286f65e62e4.png"
-        },
-        "u:fczj6ahh5b": {
-          "src": "overrides/media/VHF612503/fczj6ahh5b.jpg",
-          "thumb": "overrides/media/VHF612503/fczj6ahh5b_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "fbee06db-04b0-475c-aef0-356caccd979b.png"
-        },
-        "u:dealer-20261118-01": {
-          "src": "overrides/media/VHF612503/dealer-20261118-01.png",
-          "thumb": "overrides/media/VHF612503/dealer-20261118-01.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Грей 01.png"
-        },
-        "u:dealer-20261118-02": {
-          "src": "overrides/media/VHF612503/dealer-20261118-02.png",
-          "thumb": "overrides/media/VHF612503/dealer-20261118-02.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Грей 02.png"
-        },
-        "u:dealer-20261118-03": {
-          "src": "overrides/media/VHF612503/dealer-20261118-03.png",
-          "thumb": "overrides/media/VHF612503/dealer-20261118-03.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Грей 03.png"
-        },
-        "u:dealer-20261118-04": {
-          "src": "overrides/media/VHF612503/dealer-20261118-04.png",
-          "thumb": "overrides/media/VHF612503/dealer-20261118-04.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Грей 04.png"
-        },
-        "u:dealer-20261118-05": {
-          "src": "overrides/media/VHF612503/dealer-20261118-05.png",
-          "thumb": "overrides/media/VHF612503/dealer-20261118-05.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Грей 05.png"
-        },
-        "u:dealer-20261118-06": {
-          "src": "overrides/media/VHF612503/dealer-20261118-06.png",
-          "thumb": "overrides/media/VHF612503/dealer-20261118-06.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Грей 06.png"
-        },
-        "u:dealer-20261118-07": {
-          "src": "overrides/media/VHF612503/dealer-20261118-07.png",
-          "thumb": "overrides/media/VHF612503/dealer-20261118-07.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Грей 07.png"
-        },
-        "u:dealer-20261118-08": {
-          "src": "overrides/media/VHF612503/dealer-20261118-08.png",
-          "thumb": "overrides/media/VHF612503/dealer-20261118-08.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Грей 08.png"
-        }
-      },
+      "files": {},
       "room": null,
       "floor": null,
       "scene": ""
