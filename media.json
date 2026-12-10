@@ -4,134 +4,38 @@
   "items": {
     "VHP612038": {
       "order": [
-        "u:dealer-20261118-01",
-        "u:dealer-20261118-02",
-        "u:dealer-20261118-03",
-        "u:dealer-20261118-04",
-        "u:dealer-20261118-05",
-        "u:dealer-20261118-06",
-        "u:dealer-20261118-07",
-        "u:dealer-20261118-08",
-        "u:dealer-20261118-09",
-        "u:dealer-20261118-10",
-        "u:dealer-20261118-11"
+        "g:01.e396b087e0b0",
+        "g:02.8ebce8545ea3",
+        "g:03.6ba2b5dbd731",
+        "g:04.f481a1d9be92",
+        "g:05.194f3030ce63",
+        "g:06.8e622fb648ea",
+        "g:07.c84f77a4d56c",
+        "g:08.c4608eb4c8ee",
+        "g:09.645e9d6ab942",
+        "g:10.b6d6723f5dae",
+        "g:11.0f60dc30cb91"
       ],
       "hidden": [
-        "g:10.f4c45fd1",
-        "g:09.51fb6e96",
-        "g:11.c20a5d76",
-        "g:12.9d8ae814",
-        "g:14.976d1c22",
-        "g:13.b3e1c425",
-        "g:07.af91abc3",
-        "g:08.d005a4b3",
+        "card",
+        "tile",
+        "u:fc1b4umm8w",
         "g:01.ee69717d",
         "g:02.5ec982ec",
         "g:03.d56af41e",
         "g:04.4279afb4",
         "g:05.74cf6057",
-        "g:06.8725e868"
+        "g:06.8725e868",
+        "g:07.af91abc3",
+        "g:08.d005a4b3",
+        "g:09.51fb6e96",
+        "g:10.f4c45fd1",
+        "g:11.c20a5d76",
+        "g:12.9d8ae814",
+        "g:13.b3e1c425",
+        "g:14.976d1c22"
       ],
       "files": {
-        "u:fbz1pgdtdc": {
-          "src": "overrides/media/VHP612038/fbz1pgdtdc.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1pgdtdc_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "2efd13f3-6a85-4f81-8725-5f7c7b898c3e.png"
-        },
-        "u:fbz1qbi5tk": {
-          "src": "overrides/media/VHP612038/fbz1qbi5tk.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1qbi5tk_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "3a406538-d46a-4237-8c7d-dd1274fec90c.png"
-        },
-        "u:fbz1r2w2mf": {
-          "src": "overrides/media/VHP612038/fbz1r2w2mf.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1r2w2mf_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "4d2d7224-85ca-41ea-b888-9357e9d352fe.png"
-        },
-        "u:fbz1rwrzdo": {
-          "src": "overrides/media/VHP612038/fbz1rwrzdo.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1rwrzdo_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "8fd1f318-9ee8-473c-a23d-06cf8d3b83ed.png"
-        },
-        "u:fbz1snpf0n": {
-          "src": "overrides/media/VHP612038/fbz1snpf0n.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1snpf0n_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "68f0d245-8f30-44bd-b1d4-dd360f9e4c1c.png"
-        },
-        "u:fbz1te3ni2": {
-          "src": "overrides/media/VHP612038/fbz1te3ni2.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1te3ni2_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "227b42c1-68c8-4022-bfbf-b54857d0fd8b.png"
-        },
-        "u:fbz1v6ec3h": {
-          "src": "overrides/media/VHP612038/fbz1v6ec3h.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1v6ec3h_t.jpg",
-          "w": 2000,
-          "h": 2000,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Вставка 11.11.2026 в 05:32:56.png"
-        },
-        "u:fbz1ws8mnk": {
-          "src": "overrides/media/VHP612038/fbz1ws8mnk.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1ws8mnk_t.jpg",
-          "w": 2000,
-          "h": 2000,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Вставка 11.11.2026 в 05:33:00.png"
-        },
-        "u:fbz1ya887u": {
-          "src": "overrides/media/VHP612038/fbz1ya887u.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1ya887u_t.jpg",
-          "w": 2000,
-          "h": 2000,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Вставка 11.11.2026 в 05:33:04.png"
-        },
-        "u:fbz1z21ht7": {
-          "src": "overrides/media/VHP612038/fbz1z21ht7.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1z21ht7_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "b9e6ab70-d701-4f8a-afe4-f4d6f941aa7f.png"
-        },
-        "u:fbz1zudqaa": {
-          "src": "overrides/media/VHP612038/fbz1zudqaa.jpg",
-          "thumb": "overrides/media/VHP612038/fbz1zudqaa_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "f8b77fec-5c37-47ec-a049-fc9cb7f9fa56.png"
-        },
         "u:fc1b4umm8w": {
           "src": "overrides/media/VHP612038/fc1b4umm8w.jpg",
           "thumb": "overrides/media/VHP612038/fc1b4umm8w_t.jpg",
@@ -140,105 +44,6 @@
           "kind": "product",
           "role": "room",
           "name": "Загруженное фото"
-        },
-        "u:dealer-20261118-01": {
-          "src": "overrides/media/VHP612038/dealer-20261118-01.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-01.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 01.png"
-        },
-        "u:dealer-20261118-02": {
-          "src": "overrides/media/VHP612038/dealer-20261118-02.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-02.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 02.png"
-        },
-        "u:dealer-20261118-03": {
-          "src": "overrides/media/VHP612038/dealer-20261118-03.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-03.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 03.png"
-        },
-        "u:dealer-20261118-04": {
-          "src": "overrides/media/VHP612038/dealer-20261118-04.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-04.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 04.png"
-        },
-        "u:dealer-20261118-05": {
-          "src": "overrides/media/VHP612038/dealer-20261118-05.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-05.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 05.png"
-        },
-        "u:dealer-20261118-06": {
-          "src": "overrides/media/VHP612038/dealer-20261118-06.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-06.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 06.png"
-        },
-        "u:dealer-20261118-07": {
-          "src": "overrides/media/VHP612038/dealer-20261118-07.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-07.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 07.png"
-        },
-        "u:dealer-20261118-08": {
-          "src": "overrides/media/VHP612038/dealer-20261118-08.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-08.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 08.png"
-        },
-        "u:dealer-20261118-09": {
-          "src": "overrides/media/VHP612038/dealer-20261118-09.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-09.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 09.png"
-        },
-        "u:dealer-20261118-10": {
-          "src": "overrides/media/VHP612038/dealer-20261118-10.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-10.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 10.png"
-        },
-        "u:dealer-20261118-11": {
-          "src": "overrides/media/VHP612038/dealer-20261118-11.png",
-          "thumb": "overrides/media/VHP612038/dealer-20261118-11.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Айссноу 11.png"
         }
       },
       "room": {
