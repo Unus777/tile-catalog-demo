@@ -179,171 +179,28 @@
     },
     "VHFZ612810": {
       "order": [
-        "u:dealer-20261118-01",
-        "u:dealer-20261118-02",
-        "u:dealer-20261118-03",
-        "u:dealer-20261118-04",
-        "u:dealer-20261118-05",
-        "u:dealer-20261118-06",
-        "u:dealer-20261118-07",
-        "u:dealer-20261118-08"
+        "g:01.c69d8255a849",
+        "g:02.8584fa04cadb",
+        "g:03.046d4e0611ff",
+        "g:04.23b848438e68",
+        "g:05.b95510556a12",
+        "g:06.5a676d98e7e3",
+        "g:07.1d2faf2fab85",
+        "g:08.c4ed966dc57e"
       ],
       "hidden": [
-        "g:06.a8a141bd",
-        "g:08.00963948",
-        "g:05.a8e39baf",
-        "g:07.65bbff2b",
+        "card",
+        "tile",
         "g:01.12247809",
-        "g:04.69607824",
         "g:02.382dbcd3",
-        "g:03.90d0769c"
+        "g:03.90d0769c",
+        "g:04.69607824",
+        "g:05.a8e39baf",
+        "g:06.a8a141bd",
+        "g:07.65bbff2b",
+        "g:08.00963948"
       ],
-      "files": {
-        "u:fd2fco8hcx": {
-          "src": "overrides/media/VHFZ612810/fd2fco8hcx.jpg",
-          "thumb": "overrides/media/VHFZ612810/fd2fco8hcx_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "4e3f1680-c18b-4740-aac2-384c537d4495.png"
-        },
-        "u:fd2fdh0d8w": {
-          "src": "overrides/media/VHFZ612810/fd2fdh0d8w.jpg",
-          "thumb": "overrides/media/VHFZ612810/fd2fdh0d8w_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "9ae6eafd-3725-48f0-8840-05ea4e5570fc.png"
-        },
-        "u:fd2fe76bkg": {
-          "src": "overrides/media/VHFZ612810/fd2fe76bkg.jpg",
-          "thumb": "overrides/media/VHFZ612810/fd2fe76bkg_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "87efcf54-7bb7-4250-a7ad-ad86e311ff01.png"
-        },
-        "u:fd2fexmymg": {
-          "src": "overrides/media/VHFZ612810/fd2fexmymg.jpg",
-          "thumb": "overrides/media/VHFZ612810/fd2fexmymg_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "c411bfab-9f9f-4e84-a8e8-d88724a483eb.png"
-        },
-        "u:fd2ffk1zke": {
-          "src": "overrides/media/VHFZ612810/fd2ffk1zke.jpg",
-          "thumb": "overrides/media/VHFZ612810/fd2ffk1zke_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "c649ca89-7404-4564-83ab-1ce2e6fcf0ff.png"
-        },
-        "u:fd2fgcus1r": {
-          "src": "overrides/media/VHFZ612810/fd2fgcus1r.jpg",
-          "thumb": "overrides/media/VHFZ612810/fd2fgcus1r_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "cd006e8c-70cb-4e3c-a50a-02267513bf74.png"
-        },
-        "u:fd2fh01fye": {
-          "src": "overrides/media/VHFZ612810/fd2fh01fye.jpg",
-          "thumb": "overrides/media/VHFZ612810/fd2fh01fye_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "d26cc25a-3607-4258-87a3-f724f1f76cf8.png"
-        },
-        "u:fd2fho5z9y": {
-          "src": "overrides/media/VHFZ612810/fd2fho5z9y.jpg",
-          "thumb": "overrides/media/VHFZ612810/fd2fho5z9y_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "e9d0ba13-239b-4012-be81-b829f7600eb8.png"
-        },
-        "u:dealer-20261118-01": {
-          "src": "overrides/media/VHFZ612810/dealer-20261118-01.png",
-          "thumb": "overrides/media/VHFZ612810/dealer-20261118-01.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Крем 01.png"
-        },
-        "u:dealer-20261118-02": {
-          "src": "overrides/media/VHFZ612810/dealer-20261118-02.png",
-          "thumb": "overrides/media/VHFZ612810/dealer-20261118-02.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Крем 02.png"
-        },
-        "u:dealer-20261118-03": {
-          "src": "overrides/media/VHFZ612810/dealer-20261118-03.png",
-          "thumb": "overrides/media/VHFZ612810/dealer-20261118-03.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Крем 03.png"
-        },
-        "u:dealer-20261118-04": {
-          "src": "overrides/media/VHFZ612810/dealer-20261118-04.png",
-          "thumb": "overrides/media/VHFZ612810/dealer-20261118-04.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Крем 04.png"
-        },
-        "u:dealer-20261118-05": {
-          "src": "overrides/media/VHFZ612810/dealer-20261118-05.png",
-          "thumb": "overrides/media/VHFZ612810/dealer-20261118-05.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Крем 05.png"
-        },
-        "u:dealer-20261118-06": {
-          "src": "overrides/media/VHFZ612810/dealer-20261118-06.png",
-          "thumb": "overrides/media/VHFZ612810/dealer-20261118-06.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Крем 06.png"
-        },
-        "u:dealer-20261118-07": {
-          "src": "overrides/media/VHFZ612810/dealer-20261118-07.png",
-          "thumb": "overrides/media/VHFZ612810/dealer-20261118-07.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Крем 07.png"
-        },
-        "u:dealer-20261118-08": {
-          "src": "overrides/media/VHFZ612810/dealer-20261118-08.png",
-          "thumb": "overrides/media/VHFZ612810/dealer-20261118-08.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Бетон Крем 08.png"
-        }
-      },
+      "files": {},
       "room": null,
       "floor": null,
       "scene": ""
