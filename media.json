@@ -600,92 +600,28 @@
     },
     "VHP612826": {
       "order": [
-        "u:dealer-20261118-01",
-        "u:dealer-20261118-02",
-        "u:dealer-20261118-03",
-        "u:dealer-20261118-04",
-        "u:dealer-20261118-05",
-        "u:dealer-20261118-06",
-        "u:dealer-20261118-07",
-        "u:dealer-20261118-08"
+        "g:01.dcab147199c4",
+        "g:02.b2b624ff9e9f",
+        "g:03.58b2142d4db2",
+        "g:04.59aa723a7dd2",
+        "g:05.682cd2140eea",
+        "g:06.d18b6fa05db8",
+        "g:07.f42dfcecbd40",
+        "g:08.0d771839ea6f"
       ],
       "hidden": [
+        "card",
+        "tile",
+        "g:01.e638746b",
+        "g:02.0ef39799",
+        "g:03.ba89095c",
+        "g:04.afa5bb9d",
+        "g:05.98831518",
+        "g:06.db2eff80",
+        "g:07.f1c1877c",
         "g:08.ae968d71"
       ],
-      "files": {
-        "u:dealer-20261118-01": {
-          "src": "overrides/media/VHP612826/dealer-20261118-01.png",
-          "thumb": "overrides/media/VHP612826/dealer-20261118-01.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Минерал Грей 01.png"
-        },
-        "u:dealer-20261118-02": {
-          "src": "overrides/media/VHP612826/dealer-20261118-02.png",
-          "thumb": "overrides/media/VHP612826/dealer-20261118-02.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Минерал Грей 02.png"
-        },
-        "u:dealer-20261118-03": {
-          "src": "overrides/media/VHP612826/dealer-20261118-03.png",
-          "thumb": "overrides/media/VHP612826/dealer-20261118-03.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Минерал Грей 03.png"
-        },
-        "u:dealer-20261118-04": {
-          "src": "overrides/media/VHP612826/dealer-20261118-04.png",
-          "thumb": "overrides/media/VHP612826/dealer-20261118-04.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Минерал Грей 04.png"
-        },
-        "u:dealer-20261118-05": {
-          "src": "overrides/media/VHP612826/dealer-20261118-05.png",
-          "thumb": "overrides/media/VHP612826/dealer-20261118-05.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Минерал Грей 05.png"
-        },
-        "u:dealer-20261118-06": {
-          "src": "overrides/media/VHP612826/dealer-20261118-06.png",
-          "thumb": "overrides/media/VHP612826/dealer-20261118-06.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Минерал Грей 06.png"
-        },
-        "u:dealer-20261118-07": {
-          "src": "overrides/media/VHP612826/dealer-20261118-07.png",
-          "thumb": "overrides/media/VHP612826/dealer-20261118-07.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Минерал Грей 07.png"
-        },
-        "u:dealer-20261118-08": {
-          "src": "overrides/media/VHP612826/dealer-20261118-08.png",
-          "thumb": "overrides/media/VHP612826/dealer-20261118-08.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "Минерал Грей 08.png"
-        }
-      }
+      "files": {}
     },
     "VHP612800": {
       "order": [
