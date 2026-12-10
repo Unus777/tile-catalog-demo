@@ -669,199 +669,30 @@
       ]
     },
     "VHM612805": {
-      "files": {
-        "u:dealer-20261118-01": {
-          "src": "overrides/media/VHM612805/01.jpg",
-          "thumb": "overrides/media/VHM612805/01.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "01.jpg"
-        },
-        "u:dealer-20261118-02": {
-          "src": "overrides/media/VHM612805/02.jpg",
-          "thumb": "overrides/media/VHM612805/02.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "02.jpg"
-        },
-        "u:dealer-20261118-03": {
-          "src": "overrides/media/VHM612805/03.png",
-          "thumb": "overrides/media/VHM612805/03.png",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "03.png"
-        },
-        "u:dealer-20261118-04": {
-          "src": "overrides/media/VHM612805/04.jpg",
-          "thumb": "overrides/media/VHM612805/04.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "04.jpg"
-        },
-        "u:dealer-20261118-05": {
-          "src": "overrides/media/VHM612805/05.jpg",
-          "thumb": "overrides/media/VHM612805/05.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "05.jpg"
-        },
-        "u:dealer-20261118-06": {
-          "src": "overrides/media/VHM612805/06.jpg",
-          "thumb": "overrides/media/VHM612805/06.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "06.jpg"
-        },
-        "u:dealer-20261118-07": {
-          "src": "overrides/media/VHM612805/07.jpg",
-          "thumb": "overrides/media/VHM612805/07.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "07.jpg"
-        },
-        "u:dealer-20261118-08": {
-          "src": "overrides/media/VHM612805/08.jpg",
-          "thumb": "overrides/media/VHM612805/08.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "08.jpg"
-        },
-        "u:s0lknihskw": {
-          "src": "overrides/media/VHM612805/s0lknihskw.jpg",
-          "thumb": "overrides/media/VHM612805/s0lknihskw_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "0ab93e7a-a0df-46c1-9ca2-d8898a50d01f.png"
-        },
-        "u:s0lkp71ikw": {
-          "src": "overrides/media/VHM612805/s0lkp71ikw.jpg",
-          "thumb": "overrides/media/VHM612805/s0lkp71ikw_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "7b7e2163-4f6f-4822-9253-f79c3b218043.png"
-        },
-        "u:s0lkpx4kni": {
-          "src": "overrides/media/VHM612805/s0lkpx4kni.jpg",
-          "thumb": "overrides/media/VHM612805/s0lkpx4kni_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "8ca5e0b7-5068-4b46-a24c-306bf5f0af53.png"
-        },
-        "u:s0lkqr6qru": {
-          "src": "overrides/media/VHM612805/s0lkqr6qru.jpg",
-          "thumb": "overrides/media/VHM612805/s0lkqr6qru_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "47bcf83b-b471-4078-93b6-59510b963289.png"
-        },
-        "u:s0lkrni23u": {
-          "src": "overrides/media/VHM612805/s0lkrni23u.jpg",
-          "thumb": "overrides/media/VHM612805/s0lkrni23u_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "47e847d9-4a06-49a8-aa08-146747cec482.png"
-        },
-        "u:s0lksbuche": {
-          "src": "overrides/media/VHM612805/s0lksbuche.jpg",
-          "thumb": "overrides/media/VHM612805/s0lksbuche_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "289e6034-82ae-4174-9ef6-5df2c2ae5541.png"
-        },
-        "u:s0lkt0pv4r": {
-          "src": "overrides/media/VHM612805/s0lkt0pv4r.jpg",
-          "thumb": "overrides/media/VHM612805/s0lkt0pv4r_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "952dd3fa-f03b-462f-8c62-d38831ebcb70.png"
-        },
-        "u:s0lktud7rr": {
-          "src": "overrides/media/VHM612805/s0lktud7rr.jpg",
-          "thumb": "overrides/media/VHM612805/s0lktud7rr_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "af03c4d7-770c-419a-ae74-0dcb6db19416.png"
-        },
-        "u:s0lkujp44c": {
-          "src": "overrides/media/VHM612805/s0lkujp44c.jpg",
-          "thumb": "overrides/media/VHM612805/s0lkujp44c_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "dae21c90-0da4-4c74-ab6e-e68e5042de8c.png"
-        },
-        "u:s0lkvcwubj": {
-          "src": "overrides/media/VHM612805/s0lkvcwubj.jpg",
-          "thumb": "overrides/media/VHM612805/s0lkvcwubj_t.jpg",
-          "w": 1086,
-          "h": 1448,
-          "kind": "interior",
-          "role": "gallery",
-          "name": "e5712fa8-702c-4a36-95df-c344b6a9a6bf.png"
-        }
-      },
+      "files": {},
       "hidden": [
-        "g:05.20aedeaa",
-        "g:07.d218061c",
-        "g:04.ea1cc381",
-        "g:06.684a3a4f",
-        "g:03.ebe84cfa",
+        "card",
+        "tile",
         "g:01.cdbfce18",
         "g:02.c1796088",
-        "g:08.5885b6d5",
-        "u:dealer-20261118-01",
-        "u:dealer-20261118-02",
-        "u:dealer-20261118-03",
-        "u:dealer-20261118-04",
-        "u:dealer-20261118-05",
-        "u:dealer-20261118-06",
-        "u:dealer-20261118-07",
-        "u:dealer-20261118-08"
+        "g:03.ebe84cfa",
+        "g:04.ea1cc381",
+        "g:05.20aedeaa",
+        "g:06.684a3a4f",
+        "g:07.d218061c",
+        "g:08.5885b6d5"
       ],
       "order": [
-        "u:s0lktud7rr",
-        "u:s0lkpx4kni",
-        "u:s0lkt0pv4r",
-        "u:s0lkp71ikw",
-        "u:s0lkqr6qru",
-        "u:s0lkrni23u",
-        "u:s0lksbuche",
-        "u:s0lkujp44c",
-        "u:s0lkvcwubj",
-        "u:s0lknihskw"
+        "g:01.4d32420cd36a",
+        "g:02.cdd92ff33f6d",
+        "g:03.dada5f26acbe",
+        "g:04.0d7934465286",
+        "g:05.ebb8acf582d8",
+        "g:06.3c43056ca333",
+        "g:07.012b49ede82d",
+        "g:08.074c1c2162bb",
+        "g:09.f5a9191f88d5",
+        "g:10.1f8ce1b10969"
       ]
     },
     "VHJ600001": {
